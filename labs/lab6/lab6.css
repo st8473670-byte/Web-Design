@@ -1,0 +1,316 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 960px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.top-bar h1 {
+    font-size: 1.35rem;
+}
+
+.back-btn {
+    color: #60a5fa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+.pause-checkbox {
+    display: none;
+}
+
+.controls {
+    margin-bottom: 14px;
+}
+
+.toggle-btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s;
+}
+
+.toggle-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.pause-checkbox:checked ~ .scene,
+.pause-checkbox:checked ~ .scene * {
+    animation-play-state: paused !important;
+}
+
+.scene {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 3px solid #334155;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+    animation: skyCycle 16s linear infinite;
+}
+
+@keyframes skyCycle {
+    0%, 100% { background: linear-gradient(to bottom, #38bdf8, #bae6fd); }
+    35%      { background: linear-gradient(to bottom, #fb923c, #fde68a); }
+    55%      { background: linear-gradient(to bottom, #0f172a, #312e81); }
+    80%      { background: linear-gradient(to bottom, #0284c7, #7dd3fc); }
+}
+
+.stars {
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(2px 2px at 12% 18%, #ffffff, transparent),
+        radial-gradient(2px 2px at 28% 10%, #ffffff, transparent),
+        radial-gradient(2px 2px at 45% 24%, #ffffff, transparent),
+        radial-gradient(2px 2px at 66% 14%, #ffffff, transparent),
+        radial-gradient(2px 2px at 82% 22%, #ffffff, transparent),
+        radial-gradient(2px 2px at 91% 12%, #ffffff, transparent);
+    animation: starsFade 16s linear infinite;
+}
+
+@keyframes starsFade {
+    0%, 35%, 80%, 100% { opacity: 0; }
+    50%, 68%           { opacity: 1; }
+}
+
+.sun {
+    position: absolute;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #fef08a, #facc15);
+    box-shadow: 0 0 35px #facc15;
+    left: 10%;
+    top: 40px;
+    animation: sunMove 16s linear infinite;
+}
+
+@keyframes sunMove {
+    0%   { transform: translate(0, 120px); opacity: 0.7; }
+    25%  { transform: translate(260px, -10px); opacity: 1; }
+    50%  { transform: translate(540px, 160px); opacity: 0; }
+    75%  { transform: translate(120px, 200px); opacity: 0; }
+    100% { transform: translate(0, 120px); opacity: 0.7; }
+}
+
+.cloud {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.88);
+    border-radius: 50px;
+}
+
+.cloud::before,
+.cloud::after {
+    content: "";
+    position: absolute;
+    background: inherit;
+    border-radius: 50%;
+}
+
+.cloud-1 {
+    width: 110px;
+    height: 36px;
+    top: 55px;
+    left: -140px;
+    animation: moveCloud 18s linear infinite;
+}
+.cloud-1::before { width: 50px; height: 50px; top: -22px; left: 18px; }
+.cloud-1::after  { width: 40px; height: 40px; top: -15px; right: 16px; }
+
+.cloud-2 {
+    width: 85px;
+    height: 28px;
+    top: 115px;
+    left: -120px;
+    opacity: 0.75;
+    animation: moveCloud 24s linear infinite 6s;
+}
+.cloud-2::before { width: 38px; height: 38px; top: -18px; left: 14px; }
+.cloud-2::after  { width: 30px; height: 30px; top: -12px; right: 12px; }
+
+.cloud-3 {
+    width: 130px;
+    height: 40px;
+    top: 75px;
+    left: -160px;
+    opacity: 0.85;
+    animation: moveCloud 14s linear infinite 10s;
+}
+.cloud-3::before { width: 58px; height: 58px; top: -26px; left: 24px; }
+.cloud-3::after  { width: 46px; height: 46px; top: -18px; right: 20px; }
+
+@keyframes moveCloud {
+    from { transform: translateX(0); }
+    to   { transform: translateX(1180px); }
+}
+
+.mountains {
+    position: absolute;
+    bottom: 85px;
+    left: 0;
+    width: 200%;
+    height: 120px;
+    background:
+        linear-gradient(135deg, transparent 50%, #334155 50%) 0 0 / 160px 120px repeat-x,
+        linear-gradient(225deg, transparent 50%, #475569 50%) 80px 0 / 160px 120px repeat-x;
+    opacity: 0.6;
+    animation: scrollBg 20s linear infinite;
+}
+
+.ground {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background-color: #16a34a;
+    border-top: 8px solid #22c55e;
+    background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.12) 0px,
+        rgba(255, 255, 255, 0.12) 16px,
+        transparent 16px,
+        transparent 32px
+    );
+    background-size: 64px 64px;
+    animation: moveGround 0.8s linear infinite;
+}
+
+@keyframes moveGround {
+    from { background-position: 0 0; }
+    to   { background-position: -64px 0; }
+}
+
+@keyframes scrollBg {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+.pikachu {
+    position: absolute;
+    bottom: 84px;
+    left: 120px;
+    width: 72px;
+    height: 72px;
+    background-image: url("https://img.pokemondb.net/sprites/black-white/anim/normal/pikachu.gif");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    transform: scaleX(-1);
+    animation: pikachuJump 2.8s ease-in-out infinite;
+    z-index: 10;
+}
+
+@keyframes pikachuJump {
+    0%, 55%, 100% { transform: scaleX(-1) translateY(0); }
+    70%           { transform: scaleX(-1) translateY(-85px) rotate(-8deg); }
+    85%           { transform: scaleX(-1) translateY(0); }
+}
+
+.charizard {
+    position: absolute;
+    top: 90px;
+    right: -130px;
+    width: 110px;
+    height: 110px;
+    background-image: url("https://img.pokemondb.net/sprites/black-white/anim/normal/charizard.gif");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    animation: charizardFly 11s linear infinite;
+    z-index: 5;
+}
+
+@keyframes charizardFly {
+    0%   { transform: translate(0, 0); }
+    25%  { transform: translate(-280px, -25px); }
+    50%  { transform: translate(-580px, 15px); }
+    75%  { transform: translate(-860px, -20px); }
+    100% { transform: translate(-1150px, 10px); }
+}
+
+.bulbasaur {
+    position: absolute;
+    bottom: 84px;
+    right: 90px;
+    width: 64px;
+    height: 64px;
+    background-image: url("https://img.pokemondb.net/sprites/black-white/anim/normal/bulbasaur.gif");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    animation: bulbaHop 2.2s ease-in-out infinite;
+    z-index: 8;
+}
+
+@keyframes bulbaHop {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-16px); }
+}
+
+.pokeball {
+    position: absolute;
+    bottom: 88px;
+    right: -50px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 3px solid #0f172a;
+    background: linear-gradient(to bottom, #ef4444 46%, #0f172a 46%, #0f172a 54%, #ffffff 54%);
+    animation: rollBall 2.8s linear infinite;
+    z-index: 9;
+}
+
+.pokeball::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #ffffff;
+    border: 3px solid #0f172a;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes rollBall {
+    from { transform: translateX(0) rotate(0deg); }
+    to   { transform: translateX(-1060px) rotate(-1080deg); }
+}
