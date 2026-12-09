@@ -19,7 +19,7 @@ div > p {
 }
 
 /* 5. Усі елементи з атрибутом href, що починається з https — зелений колір */
-[href^="https"] {
+a[href^="https"] {
     color: green;
 }
 
