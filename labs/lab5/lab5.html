@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо — Бронштейн Дмитро (Лабораторна №5)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="lab5.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../../index.html" class="back-home">← На головну сайту</a>
+            <nav class="main-nav">
+                <a href="#works">Роботи</a>
+                <a href="#posts">Блог</a>
+                <a href="#contact">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h1>Привіт, я Дмитро,<br>Веб-розробник</h1>
+                <p>
+                    Студент групи КІД-41. Вивчаю HTML5, CSS3, Flexbox, CSS Grid та сучасний
+                    веб-дизайн. На цій сторінці зібрані мої останні нотатки та виконані навчальні проєкти.
+                </p>
+                <a href="#works" class="btn-primary">Переглянути роботи</a>
+            </div>
+            <div class="hero-avatar">
+                <img src="../../images/avatar.jpg" alt="Бронштейн Дмитро">
+            </div>
+        </div>
+    </section>
+
+    <section id="posts" class="recent-posts">
+        <div class="container">
+            <div class="section-header">
+                <h2>Останні публікації</h2>
+                <a href="../../index.html#labs" class="view-all">Дивитись усі</a>
+            </div>
+
+            <div class="posts-grid">
+                <article class="post-card">
+                    <h3>Верстка інтерфейсів за допомогою CSS Grid</h3>
+                    <div class="post-meta">
+                        <span>10 Гру 2026</span>
+                        <span class="divider">|</span>
+                        <span>CSS Grid, UI Design</span>
+                    </div>
+                    <p>
+                        Як побудувати складну сітку тижневого планера та повнорозмірної клавіатури
+                        без зайвих обгорток, використовуючи grid-template-columns та кастомні шрифти.
+                    </p>
+                </article>
+
+                <article class="post-card">
+                    <h3>Створення адаптивної структури YouTube на Flexbox</h3>
+                    <div class="post-meta">
+                        <span>05 Гру 2026</span>
+                        <span class="divider">|</span>
+                        <span>Flexbox, Layout</span>
+                    </div>
+                    <p>
+                        Розбираємо побудову фіксованої шапки з пошуком, бокового меню підписок
+                        та гнучкої сітки відеокарток, яка підлаштовується під ширину екрана.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="works" class="featured-works">
+        <div class="container">
+            <h2 class="works-heading">Обрані роботи</h2>
+
+            <article class="work-item">
+                <a href="../lab3/lab3.html" class="work-thumb thumb-yt">
+                    <span>YouTube Flexbox</span>
+                </a>
+                <div class="work-content">
+                    <h3><a href="../lab3/lab3.html">Клон головної сторінки YouTube</a></h3>
+                    <div class="work-meta">
+                        <span class="year-badge">2026</span>
+                        <span class="work-category">Flexbox Layout</span>
+                    </div>
+                    <p>
+                        Копія інтерфейсу головної сторінки YouTube з шапкою пошуку, боковою панеллю
+                        навігації, чіпсами категорій та адаптивною сіткою відеокарток.
+                    </p>
+                </div>
+            </article>
+
+            <article class="work-item">
+                <a href="../lab4/lab4.html" class="work-thumb thumb-planner">
+                    <span>Weekly Planner</span>
+                </a>
+                <div class="work-content">
+                    <h3><a href="../lab4/lab4.html">Інтерактивний тижневий планер</a></h3>
+                    <div class="work-meta">
+                        <span class="year-badge">2026</span>
+                        <span class="work-category">CSS Grid</span>
+                    </div>
+                    <p>
+                        Сторінка планера на базі CSS Grid із кастомними шрифтами, клікабельними
+                        чекбоксами для списку завдань та редагованими полями на кожен день тижня.
+                    </p>
+                </div>
+            </article>
+
+            <article class="work-item">
+                <a href="../../practicals/practical4/practical4.html" class="work-thumb thumb-kb">
+                    <span>Fullsize Keyboard</span>
+                </a>
+                <div class="work-content">
+                    <h3><a href="../../practicals/practical4/practical4.html">Повнорозмірна клавіатура (Fullsize)</a></h3>
+                    <div class="work-meta">
+                        <span class="year-badge">2026</span>
+                        <span class="work-category">CSS Grid & UI</span>
+                    </div>
+                    <p>
+                        Деталізована веб-клавіатура з основним блоком, навігацією та Numpad.
+                        Реалізовані 3D-тіні клавіш та візуальні стани при наведенні й натисканні.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+
+    <footer id="contact" class="site-footer">
+        <div class="container footer-inner">
+            <div class="social-links">
+                <a href="https://github.com/st8473670-byte" target="_blank" title="GitHub">GH</a>
+                <a href="mailto:st8473670@stud.duikt.edu.ua" title="Email">@</a>
+                <a href="../../index.html" title="Головна сторінка">🏠</a>
+            </div>
+            <p class="copyright">Copyright &copy;2024–2028 Бронштейн Дмитро. All rights reserved</p>
+        </div>
+    </footer>
+
+</body>
+</html>
