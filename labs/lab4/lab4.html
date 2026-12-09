@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №4 — Тижневий планер</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="lab4.css">
+</head>
+<body>
+
+    <div class="planner">
+        <header class="planner-header">
+            <div class="title-block">
+                <h1>WEEKLY PLANNER</h1>
+                <a href="../../index.html" class="back-btn">← На головну</a>
+            </div>
+            <div class="meta-fields">
+                <label>Тиждень: <input type="text" placeholder="09.12 – 15.12"></label>
+                <label>Здорова звичка: <input type="text" placeholder="Пити 2л води"></label>
+                <div class="mood-checks">
+                    <label><input type="checkbox"> Виконано!</label>
+                    <label><input type="checkbox"> Є над чим працювати</label>
+                </div>
+            </div>
+        </header>
+
+        <aside class="sidebar">
+            <section class="box">
+                <h2>TO DO LIST</h2>
+                <ul class="todo-list">
+                    <li><input type="checkbox"><input type="text" placeholder="Здати лабу №4"></li>
+                    <li><input type="checkbox"><input type="text" placeholder="Зробити практичну №4"></li>
+                    <li><input type="checkbox"><input type="text" placeholder="Підготуватись до заліку"></li>
+                    <li><input type="checkbox"><input type="text" placeholder="Нове завдання..."></li>
+                    <li><input type="checkbox"><input type="text" placeholder="Нове завдання..."></li>
+                    <li><input type="checkbox"><input type="text" placeholder="Нове завдання..."></li>
+                </ul>
+            </section>
+
+            <section class="box">
+                <h2>ГОЛОВНІ ЦІЛІ</h2>
+                <ul class="todo-list">
+                    <li><input type="checkbox"><input type="text" placeholder="Ціль 1"></li>
+                    <li><input type="checkbox"><input type="text" placeholder="Ціль 2"></li>
+                    <li><input type="checkbox"><input type="text" placeholder="Ціль 3"></li>
+                </ul>
+            </section>
+
+            <section class="box">
+                <h2>НОТАТКИ</h2>
+                <textarea class="notes-area" placeholder="Запишіть важливі думки..."></textarea>
+            </section>
+        </aside>
+
+        <main class="days-grid">
+            <article class="day-card">
+                <h3>ПОНЕДІЛОК</h3>
+                <textarea placeholder="Плани на понеділок..."></textarea>
+            </article>
+            <article class="day-card">
+                <h3>ВІВТОРОК</h3>
+                <textarea placeholder="Плани на вівторок..."></textarea>
+            </article>
+            <article class="day-card">
+                <h3>СЕРЕДА</h3>
+                <textarea placeholder="Плани на середу..."></textarea>
+            </article>
+            <article class="day-card">
+                <h3>ЧЕТВЕР</h3>
+                <textarea placeholder="Плани на четвер..."></textarea>
+            </article>
+            <article class="day-card">
+                <h3>П'ЯТНИЦЯ</h3>
+                <textarea placeholder="Плани на п'ятницю..."></textarea>
+            </article>
+            <div class="weekend-stack">
+                <article class="day-card">
+                    <h3>СУБОТА</h3>
+                    <textarea placeholder="Плани на суботу..."></textarea>
+                </article>
+                <article class="day-card">
+                    <h3>НЕДІЛЯ</h3>
+                    <textarea placeholder="Плани на неділю..."></textarea>
+                </article>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
