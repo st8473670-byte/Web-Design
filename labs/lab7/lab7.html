@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>З Новим 2027 Роком! — Лабораторна №7 (BEM + SCSS)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page">
+
+    <!-- Снігопад (блок snow) -->
+    <div class="snow" aria-hidden="true">
+        <span class="snow__flake">❄</span>
+        <span class="snow__flake">❅</span>
+        <span class="snow__flake">❆</span>
+        <span class="snow__flake">❄</span>
+        <span class="snow__flake">❅</span>
+        <span class="snow__flake">❆</span>
+        <span class="snow__flake">❄</span>
+        <span class="snow__flake">❅</span>
+    </div>
+
+    <!-- Навігація назад (блок nav-back) -->
+    <nav class="nav-back">
+        <a href="../../index.html" class="nav-back__link">← На головну сайту</a>
+    </nav>
+
+    <!-- Новорічна листівка (блок card) -->
+    <main class="card">
+        <header class="card__header">
+            <span class="card__badge">2027</span>
+            <h1 class="card__title">З Новим Роком!</h1>
+            <p class="card__subtitle">Нехай прийдешній рік принесе світло, тепло та нові перемоги</p>
+        </header>
+
+        <!-- Декоративна ялинка (блок tree) -->
+        <div class="tree">
+            <div class="tree__star">★</div>
+            <div class="tree__layer tree__layer--top"></div>
+            <div class="tree__layer tree__layer--middle"></div>
+            <div class="tree__layer tree__layer--bottom"></div>
+            <div class="tree__trunk"></div>
+        </div>
+
+        <section class="card__body">
+            <p class="card__message">
+                Бажаю, щоб у новому році кожен день був сповнений натхненням,
+                код компілювався з першого разу, а поруч завжди були близькі люди!
+            </p>
+
+            <ul class="card__wishes">
+                <li class="card__wish-item">✨ Миру, злагоди та затишку в домі</li>
+                <li class="card__wish-item">🚀 Сміливих ідей та крутих проєктів</li>
+                <li class="card__wish-item">💛 Міцного здоров'я та гарного настрою</li>
+            </ul>
+        </section>
+
+        <footer class="card__footer">
+            <a href="../../index.html" class="button button--gold">Повернутися на сайт</a>
+            <p class="card__signature">З найкращими побажаннями, Бронштейн Дмитро</p>
+        </footer>
+    </main>
+
+</body>
+</html>
