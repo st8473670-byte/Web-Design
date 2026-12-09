@@ -17,8 +17,10 @@ body {
     padding: 0 20px;
 }
 
+/* Шапка */
 .site-header {
     padding: 24px 0;
+    position: relative;
 }
 
 .header-container {
@@ -41,6 +43,11 @@ body {
     color: #21243D;
 }
 
+.menu-toggle,
+.burger-btn {
+    display: none;
+}
+
 .main-nav {
     display: flex;
     gap: 32px;
@@ -58,6 +65,7 @@ body {
     color: #FF6464;
 }
 
+/* Hero секція */
 .hero {
     padding: 80px 0 70px;
 }
@@ -109,6 +117,7 @@ body {
     box-shadow: -5px 13px 0 #EDF7FA;
 }
 
+/* Recent posts */
 .recent-posts {
     background-color: #EDF7FA;
     padding: 28px 0 36px;
@@ -161,6 +170,7 @@ body {
     font-size: 16px;
     margin-bottom: 14px;
     display: flex;
+    flex-wrap: wrap;
     gap: 16px;
 }
 
@@ -172,6 +182,7 @@ body {
     font-size: 16px;
 }
 
+/* Featured works */
 .featured-works {
     padding: 36px 0 60px;
 }
@@ -253,6 +264,7 @@ body {
     font-size: 16px;
 }
 
+/* Футер */
 .site-footer {
     padding: 40px 0 50px;
     text-align: center;
@@ -289,9 +301,73 @@ body {
     color: #21243D;
 }
 
+/* =========================================
+   АДАПТИВНІСТЬ (Лабораторна робота №8)
+   ========================================= */
+
+/* Планшети та мобільні (до 768px) */
 @media (max-width: 768px) {
+    .site-header {
+        padding: 18px 0;
+    }
+
+    /* Кнопка бургер-меню */
+    .burger-btn {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 20px;
+        cursor: pointer;
+        z-index: 20;
+    }
+
+    .burger-btn span {
+        display: block;
+        height: 2.5px;
+        width: 100%;
+        background-color: #21243D;
+        border-radius: 2px;
+        transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    /* Випадаюче мобільне меню */
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #FFFFFF;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding: 20px 0;
+        border-bottom: 1px solid #E0E0E0;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+        z-index: 15;
+    }
+
+    .menu-toggle:checked ~ .main-nav {
+        display: flex;
+    }
+
+    /* Анімація бургера в хрестик */
+    .menu-toggle:checked + .burger-btn span:nth-child(1) {
+        transform: translateY(8.5px) rotate(45deg);
+    }
+
+    .menu-toggle:checked + .burger-btn span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle:checked + .burger-btn span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    /* Hero секція */
     .hero {
-        padding: 36px 0 50px;
+        padding: 28px 0 56px;
     }
 
     .hero-inner {
@@ -302,15 +378,33 @@ body {
 
     .hero-text h1 {
         font-size: 32px;
+        line-height: 1.25;
+        margin-bottom: 18px;
+    }
+
+    .hero-text p {
+        margin-bottom: 26px;
     }
 
     .hero-avatar img {
-        width: 175px;
-        height: 175px;
+        width: 170px;
+        height: 170px;
+        box-shadow: -3px 9px 0 #EDF7FA;
+    }
+
+    /* Recent posts */
+    .recent-posts {
+        padding: 20px 0 36px;
     }
 
     .section-header {
         justify-content: center;
+        margin-bottom: 16px;
+    }
+
+    .section-header h2,
+    .works-heading {
+        font-size: 18px;
     }
 
     .view-all {
@@ -319,18 +413,70 @@ body {
 
     .posts-grid {
         grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .post-card {
+        padding: 18px;
+    }
+
+    .post-card h3 {
+        font-size: 22px;
+    }
+
+    /* Featured works */
+    .featured-works {
+        padding: 24px 0 40px;
     }
 
     .works-heading {
         text-align: center;
+        margin-bottom: 18px;
     }
 
     .work-item {
         flex-direction: column;
+        gap: 16px;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
     }
 
     .work-thumb {
         width: 100%;
-        height: 200px;
+        height: 220px;
+    }
+
+    .work-content h3 {
+        font-size: 24px;
+    }
+
+    .work-meta {
+        gap: 18px;
+        margin-bottom: 14px;
+    }
+
+    .work-category {
+        font-size: 16px;
+    }
+}
+
+/* Невеликі смартфони (до 420px) */
+@media (max-width: 420px) {
+    .container {
+        padding: 0 14px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .btn-primary {
+        width: 100%;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    .work-thumb {
+        height: 190px;
     }
 }
