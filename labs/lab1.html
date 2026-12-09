@@ -1,1 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №1 — Форма реєстрації</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
 
+    <header>
+        <div class="container">
+            <h1>Лабораторна робота №1: Форма реєстрації</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="../index.html#about">Про мене</a></li>
+                    <li><a href="../index.html#practicals">Практичні роботи</a></li>
+                    <li><a href="../index.html#labs">Лабораторні заняття</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Реєстрація користувача</h2>
+            <form action="https://webhook.site/c4c968d3-92d0-4d88-9f61-2536c84c2d9e" method="POST" class="reg-form">
+                <div class="form-group">
+                    <label for="first_name">Ім'я: *</label>
+                    <input type="text" id="first_name" name="first_name" placeholder="Введіть ваше ім'я" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="last_name">Прізвище: *</label>
+                    <input type="text" id="last_name" name="last_name" placeholder="Введіть ваше прізвище" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Електронна пошта: *</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль: *</label>
+                    <input type="password" id="password" name="password" placeholder="Введіть пароль" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm_password">Підтвердження паролю: *</label>
+                    <input type="password" id="confirm_password" name="confirm_password" placeholder="Повторіть пароль" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="birthdate">Дата народження:</label>
+                    <input type="date" id="birthdate" name="birthdate">
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Стать:</label>
+                    <select id="gender" name="gender">
+                        <option value="">Оберіть стать</option>
+                        <option value="male">Чоловіча</option>
+                        <option value="female">Жіноча</option>
+                        <option value="other">Інша</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <input type="submit" value="Зареєструватися" class="btn-submit">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024–2028 Бронштейн Дмитро | <a href="../index.html">Повернутися на головну</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
