@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #eef2f6;
+    color: #1e293b;
+    padding: 20px;
+}
+
+.planner {
+    max-width: 1200px;
+    width: 96%;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 2px solid #1e293b;
+    border-radius: 10px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: minmax(230px, 1fr) 3fr;
+    grid-template-rows: auto 1fr;
+    gap: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Шапка планера */
+.planner-header {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 2px solid #1e293b;
+    padding-bottom: 14px;
+}
+
+.title-block h1 {
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    letter-spacing: 2px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 0.85rem;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+.meta-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.meta-fields input[type="text"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #94a3b8;
+    font-family: 'Caveat', cursive;
+    font-size: 1.2rem;
+    padding: 2px 4px;
+    outline: none;
+}
+
+.meta-fields input[type="text"]:focus {
+    border-bottom-color: #2563eb;
+}
+
+.mood-checks {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mood-checks label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+/* Ліва колонка (To Do + Цілі + Нотатки) */
+.sidebar {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    gap: 16px;
+}
+
+.box {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 12px;
+    background: #f8fafc;
+}
+
+.box h2 {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+}
+
+.todo-list {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+}
+
+.todo-list li {
+    display: grid;
+    grid-template-columns: 18px 1fr;
+    align-items: center;
+    gap: 8px;
+}
+
+.todo-list input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #2563eb;
+}
+
+.todo-list input[type="text"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px dashed #cbd5e1;
+    background: transparent;
+    font-family: 'Caveat', cursive;
+    font-size: 1.2rem;
+    outline: none;
+}
+
+.todo-list input[type="checkbox"]:checked + input[type="text"] {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.notes-area {
+    width: 100%;
+    min-height: 100px;
+    border: none;
+    background: transparent;
+    resize: vertical;
+    font-family: 'Caveat', cursive;
+    font-size: 1.2rem;
+    outline: none;
+}
+
+/* Сітка днів тижня */
+.days-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(160px, 1fr));
+    grid-template-rows: repeat(2, minmax(210px, 1fr));
+    gap: 14px;
+}
+
+.day-card {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    background: #ffffff;
+}
+
+.day-card h3 {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    color: #1e293b;
+    background: #e2e8f0;
+    padding: 5px 8px;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.day-card textarea {
+    width: 100%;
+    height: 100%;
+    border: none;
+    resize: none;
+    font-family: 'Caveat', cursive;
+    font-size: 1.25rem;
+    line-height: 1.4;
+    outline: none;
+}
+
+.weekend-stack {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
