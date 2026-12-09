@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube — Практична та Лабораторна №3 (Flexbox)</title>
+    <link rel="stylesheet" href="lab3.css">
+</head>
+<body>
+
+    <header class="yt-header">
+        <div class="header-left">
+            <button class="icon-btn" title="Меню">☰</button>
+            <a href="../../index.html" class="logo" title="На головну сайту">
+                <span class="logo-icon">▶</span>
+                <span class="logo-text">Premium</span>
+                <sup class="logo-country">UA</sup>
+            </a>
+        </div>
+
+        <div class="header-center">
+            <form class="search-form" action="#" method="GET">
+                <input type="text" class="search-input" placeholder="Пошук">
+                <button type="submit" class="search-btn" title="Пошук">🔍</button>
+            </form>
+            <button class="mic-btn" title="Голосовий пошук">🎤</button>
+        </div>
+
+        <div class="header-right">
+            <button class="icon-btn" title="Створити">📹</button>
+            <button class="icon-btn" title="Сповіщення">🔔</button>
+            <div class="user-avatar" title="Бронштейн Дмитро">Д</div>
+        </div>
+    </header>
+
+    <div class="main-layout">
+        <aside class="sidebar">
+            <nav class="sidebar-section">
+                <a href="#" class="sidebar-item active"><span class="item-icon">🏠</span><span>Головна</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">⚡</span><span>YouTube Shorts</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">📺</span><span>Підписки</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">🎵</span><span>YouTube Music</span></a>
+            </nav>
+
+            <hr class="sidebar-divider">
+
+            <nav class="sidebar-section">
+                <div class="sidebar-title">Ви ›</div>
+                <a href="#" class="sidebar-item"><span class="item-icon">👤</span><span>Ваш канал</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">🕒</span><span>Історія</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">🎬</span><span>Ваші відео</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">⏳</span><span>Переглянути пізні...</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">⬇️</span><span>Завантаження</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">⌄</span><span>Показати більше</span></a>
+            </nav>
+
+            <hr class="sidebar-divider">
+
+            <nav class="sidebar-section">
+                <div class="sidebar-title">Підписки</div>
+                <a href="#" class="sidebar-item"><span class="sub-avatar" style="background:#1e293b;">W</span><span>WAS: Популярн...</span></a>
+                <a href="#" class="sidebar-item"><span class="sub-avatar" style="background:#b91c1c;">D</span><span>TheDRZJ</span></a>
+                <a href="#" class="sidebar-item"><span class="sub-avatar" style="background:#15803d;">R</span><span>ROZETKA</span></a>
+                <a href="#" class="sidebar-item"><span class="sub-avatar" style="background:#0369a1;">А</span><span>Алексей Макар...</span></a>
+                <a href="#" class="sidebar-item"><span class="sub-avatar" style="background:#7c3aed;">Х</span><span>Хащі</span></a>
+                <a href="#" class="sidebar-item"><span class="sub-avatar" style="background:#ca8a04;">К</span><span>Клятий раціона...</span></a>
+                <a href="#" class="sidebar-item"><span class="item-icon">⌄</span><span>Показати ще 24</span></a>
+            </nav>
+
+            <hr class="sidebar-divider">
+
+            <div class="sidebar-section">
+                <a href="../../index.html" class="sidebar-item back-link"><span class="item-icon">←</span><span>На головну сайту</span></a>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="chips-bar">
+                <button class="chip active">Усі</button>
+                <button class="chip">Ігри</button>
+                <button class="chip">Музика</button>
+                <button class="chip">Пряма трансляція</button>
+                <button class="chip">Новини</button>
+                <button class="chip">Пригодницький бойовик</button>
+                <button class="chip">Образотворчі мистецтва</button>
+                <button class="chip">Мультфільми</button>
+                <button class="chip">Нещодавні завантаження</button>
+                <button class="chip">Ви дивилися</button>
+            </div>
+
+            <section class="videos-container">
+                <article class="video-card">
+                    <div class="thumbnail thumb-1">
+                        <span class="thumb-label">ЧТО БЫЛО, ТО И ЕЛИ</span>
+                        <span class="duration">32:08</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background:#dc2626;">RT</div>
+                        <div class="video-meta">
+                            <h3 class="video-title">Какие овощи выращивали предки? // Дробышевский...</h3>
+                            <p class="channel-name">RTVI Развлечения</p>
+                            <p class="video-stats">276 тис. переглядів • 11 місяців тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-2">
+                        <span class="thumb-label">GET STUFF DONE</span>
+                        <span class="duration">26:47</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background:#ea580c;">AD</div>
+                        <div class="video-meta">
+                            <h3 class="video-title">How to Get Stuff Done When You Have ADHD</h3>
+                            <p class="channel-name">How to ADHD</p>
+                            <p class="video-stats">1,2 млн переглядів • 7 років тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-3">
+                        <span class="thumb-label">НАСЛІДКИ ЗРОСТАННЯ БОРГУ УКРАЇНИ</span>
+                        <span class="duration">4:46</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background:#0f766e;">ЕП</div>
+                        <div class="video-meta">
+                            <h3 class="video-title">Як збільшився борг України за час великої війни? | Економічн...</h3>
+                            <p class="channel-name">Економічна правда</p>
+                            <p class="video-stats">78 тис. переглядів • 1 місяць тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-4">
+                        <span class="thumb-label">ЩО БІСИТЬ ЖУРНАЛІСТКУ</span>
+                        <span class="duration">23:59</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background:#1d4ed8;">LK</div>
+                        <div class="video-meta">
+                            <h3 class="video-title">Що Бісить Журналістку | Марія Малевська</h3>
+                            <p class="channel-name">LUKI</p>
+                            <p class="video-stats">70 тис. переглядів • 4 місяці тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-5">
+                        <span class="thumb-label">ОКУПАНТІВ-САДИСТІВ ІДЕНТИФІКОВАНО</span>
+                        <span class="duration">30:18</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background:#111827;">BI</div>
+                        <div class="video-meta">
+                            <h3 class="video-title">«Це твоя лопата, копатимеш собі яму»: знайдено росіян, які...</h3>
+                            <p class="channel-name">BIHUS Info</p>
+                            <p class="video-stats">90 тис. переглядів • 1 день тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-6">
+                        <span class="thumb-label">UI DESIGN TREND: NEO-BRUTALISM</span>
+                        <span class="duration">12:15</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background:#9333ea;">HL</div>
+                        <div class="video-meta">
+                            <h3 class="video-title">Neo-Brutalism: The Rising Design Trend</h3>
+                            <p class="channel-name">Halo Lab</p>
+                            <p class="video-stats">242 перегляди • 1 день тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-7">
+                        <span class="thumb-label">ЛЕСЬ ПОДЕРВ'ЯНСЬКИЙ — ПРО БОБРА</span>
+                        <span class="duration">2:03</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background:#475569;">ЛП</div>
+                        <div class="video-meta">
+                            <h3 class="video-title">Лесь Подерв'янський Про бобра</h3>
+                            <p class="channel-name">Лесь Подерв'янський</p>
+                            <p class="video-stats">434 тис. переглядів • 5 років тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-8">
+                        <span class="thumb-label">HEAD DRAWING: LOOMIS METHOD</span>
+                        <span class="duration">20:19</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar" style="background:#b45309;">OP</div>
+                        <div class="video-meta">
+                            <h3 class="video-title">Unvealing the Amazing Secret for Drawing the Perfect Portrait...</h3>
+                            <p class="channel-name">One pencil tutorial</p>
+                            <p class="video-stats">1,3 млн переглядів • 3 місяці тому</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
